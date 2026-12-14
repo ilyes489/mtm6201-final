@@ -1,0 +1,24 @@
+:root {
+  --color-primary: #2176ce;
+  --color-primary-light: #cfe6ff;
+  --color-background: #f4f8fc;
+  --color-text: #202124;
+  --color-white: #ffffff;
+  --color-volunteer: #2ba273;
+  --color-donate: #ffbd36;
+  --color-animal: #f4774c;
+  --font-family-base: "Poppins", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+}
