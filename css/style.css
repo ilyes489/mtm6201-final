@@ -99,3 +99,26 @@ body {
     min-height: 440px;
   }
 }
+
+.kindnessimage {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.btn-success {
+  --bs-btn-bg: var(--color-volunteer);
+  --bs-btn-border-color: var(--color-volunteer);
+  --bs-btn-hover-bg: #23835f;
+  --bs-btn-hover-border-color: #23835f;
+  --bs-btn-active-bg: #23835f;
+  --bs-btn-active-border-color: #23835f;
+}
+
+.btn-warning {
+  --bs-btn-bg: var(--color-donate);
+  --bs-btn-border-color: var(--color-donate);
+  --bs-btn-hover-bg: #e6aa30;
+  --bs-btn-hover-border-color: #e6aa30;
+  --bs-btn-active-bg: #e6aa30;
+  --bs-btn-active-border-color: #e6aa30;
+}
