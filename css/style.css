@@ -1,3 +1,4 @@
+/* these colors match the design */
 :root {
   --color-primary: #2176ce;
   --color-primary-light: #cfe6ff;
@@ -8,17 +9,93 @@
   --color-donate: #ffbd36;
   --color-animal: #f4774c;
   --font-family-base: "Poppins", Arial, sans-serif;
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+  --bs-primary-rgb: 33, 118, 206;
 }
 
 body {
-  margin: 0;
   background-color: var(--color-background);
   color: var(--color-text);
   font-family: var(--font-family-base);
+}
+
+/* bootstrap buttons use the main blue from the palette */
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: #195da5;
+  --bs-btn-hover-border-color: #195da5;
+  --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+  --bs-btn-active-bg: #195da5;
+  --bs-btn-active-border-color: #195da5;
+}
+
+.siteheader {
+  background-color: var(--color-primary-light);
+}
+
+.sitebrand img {
+  display: block;
+  width: 145px;
+}
+
+.siteheader .nav-link {
+  color: var(--color-text);
+  font-size: 0.9rem;
+}
+
+.siteheader .nav-link:hover,
+.siteheader .nav-link:focus {
+  color: var(--color-primary);
+}
+
+/* the dark layer keeps white text clear on the photo */
+.herosection {
+  display: grid;
+  min-height: 360px;
+  place-items: center;
+  padding: 4rem 1.5rem;
+  /* I used an AI prompt to add the cover image with a black overlay with opacity */
+  background: linear-gradient(rgb(0 0 0 / 48%), rgb(0 0 0 / 48%)), url("../images/homepage-hero.png") center / cover;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.herocontent {
+  max-width: 550px;
+}
+
+.herocontent h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+}
+
+.herocontent p {
+  max-width: 480px;
+  margin: 0 auto 1.5rem;
+}
+
+.heroactions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.heroactions .btn {
+  min-width: 130px;
+  padding: 0.7rem 1.3rem;
+}
+
+/* tablets use a taller hero than phones */
+@media (min-width: 768px) {
+  .herosection {
+    min-height: 400px;
+  }
+}
+
+/* desktop uses the tallest hero to match the wide design */
+@media (min-width: 992px) {
+  .herosection {
+    min-height: 440px;
+  }
 }
