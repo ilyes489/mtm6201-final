@@ -29,26 +29,30 @@ body {
   --bs-btn-active-border-color: #195da5;
 }
 
+/* the pale blue header matches the wireframe */
 .siteheader {
   background-color: var(--color-primary-light);
 }
 
+/* the logo stays large enough to read in the header */
 .sitebrand img {
   display: block;
   width: 145px;
 }
 
+/* dark menu text is clear against the pale blue */
 .siteheader .nav-link {
   color: var(--color-text);
   font-size: 0.9rem;
 }
 
+/* blue feedback shows which menu link is selected */
 .siteheader .nav-link:hover,
 .siteheader .nav-link:focus {
   color: var(--color-primary);
 }
 
-/* the dark layer keeps white text clear on the photo */
+/* centered text sits on top of a dark cover photo */
 .herosection {
   display: grid;
   min-height: 360px;
@@ -60,20 +64,24 @@ body {
   text-align: center;
 }
 
+/* a set width keeps the hero text easy to read */
 .herocontent {
   max-width: 550px;
 }
 
+/* the large heading is the first thing visitors notice */
 .herocontent h1 {
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 700;
 }
 
+/* the paragraph stays narrow and centered under the heading */
 .herocontent p {
   max-width: 480px;
   margin: 0 auto 1.5rem;
 }
 
+/* the two actions stay centered with space between them */
 .heroactions {
   display: flex;
   flex-wrap: wrap;
@@ -81,30 +89,33 @@ body {
   gap: 0.75rem;
 }
 
+/* equal button sizes make the hero actions look balanced */
 .heroactions .btn {
   min-width: 130px;
   padding: 0.7rem 1.3rem;
 }
 
-/* tablets use a taller hero than phones */
+/* the taller tablet hero gives the text and image more room */
 @media (min-width: 768px) {
   .herosection {
     min-height: 400px;
   }
 }
 
-/* desktop uses the tallest hero to match the wide design */
+/* the tallest hero matches the wide desktop wireframe */
 @media (min-width: 992px) {
   .herosection {
     min-height: 440px;
   }
 }
 
+/* square photos make the volunteer adopt and donate cards line up */
 .kindnessimage {
   aspect-ratio: 1;
   object-fit: cover;
 }
 
+/* green buttons match the volunteer color in the palette */
 .btn-success {
   --bs-btn-bg: var(--color-volunteer);
   --bs-btn-border-color: var(--color-volunteer);
@@ -114,6 +125,7 @@ body {
   --bs-btn-active-border-color: #23835f;
 }
 
+/* gold buttons match the donate color in the palette */
 .btn-warning {
   --bs-btn-bg: var(--color-donate);
   --bs-btn-border-color: var(--color-donate);
@@ -121,4 +133,62 @@ body {
   --bs-btn-hover-border-color: #e6aa30;
   --bs-btn-active-bg: #e6aa30;
   --bs-btn-active-border-color: #e6aa30;
+}
+
+/* the story introduction stays centered above the animal stories */
+.storyintro {
+  max-width: 760px;
+}
+
+/* square thumbnails line up beside each animal story */
+.storyimage {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/* pale blue helps the help section stand out from the page */
+.helpbox {
+  background-color: var(--color-primary-light);
+}
+
+/* the blue footer makes a clear end to the page */
+.sitefooter {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* white links are easy to see on the blue footer */
+.sitefooter a {
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+/* underlines show when a footer link is selected */
+.sitefooter a:hover,
+.sitefooter a:focus {
+  text-decoration: underline;
+}
+
+/* space keeps the footer page links easy to scan */
+.sitefooter li {
+  margin-bottom: 0.5rem;
+}
+
+/* the white logo matches the footer background */
+.footerlogo {
+  width: 145px;
+}
+
+/* small icons keep the social links together */
+.sociallinks img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* the map fills the footer column and has room to see the streets */
+.footermap {
+  width: 100%;
+  min-height: 200px;
+  border: 0;
 }

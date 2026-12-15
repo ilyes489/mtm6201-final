@@ -97,7 +97,122 @@
           </div>
         </div>
       </section>
+
+      <section class="py-5" id="stories" aria-labelledby="storiesTitle">
+        <div class="container">
+          <div class="mx-auto mb-4 text-center storyintro">
+            <h2 class="fw-bold" id="storiesTitle">Stories of Hope, Love and Second Chances</h2>
+            <p>Discover the journeys of the lives we have touched, the care they receive, and the love that makes every second chance possible.</p>
+          </div>
+
+          <!-- use  grid to show two stories on each row -->
+          <div class="row g-4">
+            <article class="col-12 col-md-6">
+              <div class="row g-3">
+                <div class="col-4">
+                  <img class="storyimage img-fluid w-100" src="images/max-story.png" alt="Max being cared for by a shelter volunteer">
+                </div>
+                <div class="col-8">
+                  <h3 class="h5">Max</h3>
+                  <p>Found alone on the streets, Max arrived scared and hungry. Today, he is healthy, playful, and ready to find a family he can call home.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-12 col-md-6">
+              <div class="row g-3">
+                <div class="col-4">
+                  <img class="storyimage img-fluid w-100" src="images/rocky-story.png" alt="Rocky spending time with a volunteer">
+                </div>
+                <div class="col-8">
+                  <h3 class="h5">Rocky</h3>
+                  <p>Despite a difficult past, Rocky never lost his gentle spirit. He now spends his days playing with volunteers and spreading happiness wherever he goes.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-12 col-md-6">
+              <div class="row g-3">
+                <div class="col-4">
+                  <img class="storyimage img-fluid w-100" src="images/bella-story.png" alt="Bella being held by a shelter volunteer">
+                </div>
+                <div class="col-8">
+                  <h3 class="h5">Bella</h3>
+                  <p>Bella has found comfort and care in our shelter, but one thing is still missing: a family of her own. She is ready to fill a loving home with endless purrs.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-12 col-md-6">
+              <div class="row g-3">
+                <div class="col-4">
+                  <img class="storyimage img-fluid w-100" src="images/luna-story.png" alt="Luna receiving care from shelter volunteers">
+                </div>
+                <div class="col-8">
+                  <h3 class="h5">Luna</h3>
+                  <p>Luna was rescued as a tiny kitten with no one to care for her. With patience and love, she learned to trust again and discovered the joy of being safe.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="mt-4 text-center">
+            <a class="btn btn-primary rounded-pill px-4" href="#stories">Discover more</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container py-4" aria-labelledby="helpTitle">
+        <h2 class="mb-3 text-center fw-bold" id="helpTitle">What are you waiting for?</h2>
+        <div class="helpbox rounded-4 p-4 text-center">
+          <h3 class="h4 fw-semibold">Help us give every animal the love, safety, and home they deserve.</h3>
+          <a class="btn btn-primary rounded-pill me-2" href="#donate">Help now</a>
+          <a class="btn btn-light rounded-pill" href="#footer">Contact us</a>
+        </div>
+      </section>
     </main>
+
+    <footer class="sitefooter mt-5 py-5" id="footer">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-md-4 text-center text-md-start">
+            <a href="index.html" aria-label="Pawsitive Futures home">
+              <img class="footerlogo mb-3" src="images/pawsitive-futures-logo-white.png" alt="Pawsitive Futures">
+            </a>
+            <p>A safe haven for animals in need, built on love, compassion, and second chances. We rescue, care for, and protect abandoned animals while helping them find loving homes.</p>
+            <nav class="sociallinks d-flex justify-content-center justify-content-md-start gap-3" aria-label="Social media">
+              <a href="https://www.facebook.com/" aria-label="Facebook"><img src="images/facebook-icon.png" alt=""></a>
+              <a href="https://www.twitter.com/" aria-label="Twitter"><img src="images/twitter-icon.png" alt=""></a>
+              <a href="https://www.linkedin.com/" aria-label="LinkedIn"><img src="images/linkedin-icon.png" alt=""></a>
+              <a href="https://www.instagram.com/" aria-label="Instagram"><img src="images/instagram-icon.png" alt=""></a>
+            </nav>
+          </div>
+
+          <nav class="col-12 col-md-3 text-center text-md-start" aria-label="Footer pages">
+            <h2 class="h5 fw-bold">Pages</h2>
+            <ul class="list-unstyled">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#adopt">Adopt</a></li>
+              <li><a href="#volunteer">Volunteer</a></li>
+              <li><a href="#stories">Stories</a></li>
+              <li><a href="#events">Events</a></li>
+            </ul>
+          </nav>
+
+          <div class="col-12 col-md-5 text-center text-md-start">
+            <h2 class="h5 fw-bold">Maps Location</h2>
+            <!-- I used an AI prompt to add a map to the footer with an iframe : add a map to the footer of algonquin location -->
+            <iframe
+              class="footermap"
+              src="https://maps.google.com/maps?q=Algonquin%20College%20Ottawa&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              title="Map showing Algonquin College in Ottawa"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
