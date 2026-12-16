@@ -28,10 +28,10 @@
 
           <div class="collapse navbar-collapse" id="mainmenu">
             <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
-              <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
               <li class="nav-item"><a class="nav-link" href="#adopt">Adopt</a></li>
               <li class="nav-item"><a class="nav-link" href="#volunteer">Volunteer</a></li>
-              <li class="nav-item"><a class="nav-link" href="#stories">Stories</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="stories.html">Stories</a></li>
               <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
               <li class="nav-item"><a class="btn btn-primary rounded-pill mt-2 mt-lg-0" href="#donate">Donate</a></li>
             </ul>
@@ -126,7 +126,63 @@
           </div>
         </div>
       </section>
+
+      <!-- Call-to-action section encouraging visitors to help the shelter -->
+      <section class="container py-4" aria-labelledby="helpTitle">
+        <h2 class="mb-3 text-center fw-bold" id="helpTitle">What are you waiting for?</h2>
+        <div class="helpbox rounded-4 p-4 text-center">
+          <h3 class="h4 fw-semibold">Help us give every animal the love, safety, and home they deserve.</h3>
+          <a class="btn btn-primary rounded-pill me-2" href="#donate">Help now</a>
+          <a class="btn btn-light rounded-pill" href="#footer">Contact us</a>
+        </div>
+      </section>
     </main>
+
+    <!-- Footer copied from the home page to keep the site consistent -->
+    <footer class="sitefooter mt-5 py-5" id="footer">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <!-- Shelter description and social media links -->
+          <div class="col-12 col-md-4 text-center text-md-start">
+            <a href="index.html" aria-label="Pawsitive Futures home">
+              <img class="footerlogo mb-3" src="images/pawsitive-futures-logo-white.png" alt="Pawsitive Futures">
+            </a>
+            <p>A safe haven for animals in need, built on love, compassion, and second chances. We rescue, care for, and protect abandoned animals while helping them find loving homes.</p>
+            <nav class="sociallinks d-flex justify-content-center justify-content-md-start gap-3" aria-label="Social media">
+              <a href="https://www.facebook.com/" aria-label="Facebook"><img src="images/facebook-icon.png" alt=""></a>
+              <a href="https://www.twitter.com/" aria-label="Twitter"><img src="images/twitter-icon.png" alt=""></a>
+              <a href="https://www.linkedin.com/" aria-label="LinkedIn"><img src="images/linkedin-icon.png" alt=""></a>
+              <a href="https://www.instagram.com/" aria-label="Instagram"><img src="images/instagram-icon.png" alt=""></a>
+            </nav>
+          </div>
+
+          <!-- Footer page navigation -->
+          <nav class="col-12 col-md-3 text-center text-md-start" aria-label="Footer pages">
+            <h2 class="h5 fw-bold">Pages</h2>
+            <ul class="list-unstyled">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#adopt">Adopt</a></li>
+              <li><a href="#volunteer">Volunteer</a></li>
+              <li><a href="stories.html">Stories</a></li>
+              <li><a href="#events">Events</a></li>
+            </ul>
+          </nav>
+
+          <!-- Map showing the shelter's college location -->
+          <div class="col-12 col-md-5 text-center text-md-start">
+            <h2 class="h5 fw-bold">Maps Location</h2>
+            <!-- I used an AI prompt to add a map to the footer with an iframe: add a map to the footer of Algonquin College location -->
+            <iframe
+              class="footermap"
+              src="https://maps.google.com/maps?q=Algonquin%20College%20Ottawa&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              title="Map showing Algonquin College in Ottawa"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </footer>
 
     <!-- I used an AI prompt to add this script so the mobile menu can open i asked the ai to make the menu opened in mobile-->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
